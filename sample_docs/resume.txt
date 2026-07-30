@@ -1,0 +1,73 @@
+KEERTHANA CHIRAVURI
+Birmingham, AL | (205) 243-2910 | keerthana2749@gmail.com | Open to Relocate
+
+PROFESSIONAL SUMMARY
+Data Analyst with 3+ years of experience building SQL- and Python-driven analytics solutions,
+automated reporting pipelines, and executive-facing BI dashboards across healthcare, education,
+and enterprise operations. Skilled at aggregating and normalizing large datasets, designing
+scalable ETL/ELT pipelines, and translating business questions into actionable insight for
+finance, operations, and leadership stakeholders. M.S. in Computer Science with coursework in
+Machine Learning, Data Mining, and Generative AI.
+
+TECHNICAL SKILLS
+Data & Analytics: SQL, Python, Data Wrangling, ETL/ELT Pipelines, Medallion Architecture, Power BI, DAX
+Languages & Frameworks: React.js, JavaScript, TypeScript
+Databases: MS SQL Server, PostgreSQL, MongoDB, MySQL, Snowflake, Oracle, Redis, Azure SQL
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, CloudWatch), Azure Monitor, Kubernetes, Docker, CI/CD
+AI & Other: Machine Learning, LLMs, NLP, Scikit-learn, Apache Kafka, Apache Spark, Databricks
+
+PROFESSIONAL EXPERIENCE
+
+Data & Analytics Engineer (Full-Stack) - JOBOT (Client: BLOX), Bessemer, USA
+Sep 2025 - Present
+Design and develop full-stack data applications and scalable APIs to transform raw operational
+data into analytics-ready formats. Build and maintain Power BI dashboards for finance and
+operations stakeholders. Architect ETL/ELT pipelines following Medallion Architecture. Conduct
+data quality audits and root-cause analysis using Azure Monitor and CloudWatch. Drive automation
+initiatives for recurring reporting tasks.
+
+Software Engineer - Hexaware Technologies, Bengaluru, India
+Jan 2022 - Dec 2023
+Performed advanced SQL query optimization for a healthcare platform managing 100M+ patient
+records, reducing critical reporting query execution time by 78 percent, from 90 seconds to
+20 seconds. Designed and maintained MongoDB database structures supporting sub-second query
+response. Implemented parallel data processing frameworks, accelerating batch processing by
+40 percent. Collaborated cross-functionally with business teams to identify data sources and
+build forecasts.
+
+KEY PROJECTS
+
+Superstore Sales and Profitability Analysis (SQL, Python, Power BI)
+Built an ETL pipeline using Python and pandas into SQLite, and wrote 8 SQL queries to analyze
+9,994 retail transactions. Identified a product sub-category losing $17,700 in profit due to a
+26 percent average discount rate, and pinpointed the 25 percent discount threshold at which
+margin turns negative. Built a Power BI dashboard with DAX measures to present pricing
+recommendations to stakeholders.
+
+AI-Powered Document Q&A Assistant (RAG System)
+Built a full-stack data automation application using Python and LLM APIs, achieving approximately
+85 percent answer accuracy. Applied NLP techniques to improve document retrieval relevance by
+approximately 35 percent. Delivered dashboards to track and interpret system performance metrics.
+
+E-Learning Platform - Full-Stack Web Application
+Built a full-stack application with a PostgreSQL database on AWS RDS serving 5,000+ monthly
+active users. Created analytics dashboards to monitor platform performance and operational
+trends.
+
+Brain Tumor Detection - Deep Learning Classification
+Designed an ML image classification model achieving approximately 92 percent accuracy on
+3,000+ MR images. Findings published at the 9th International Conference on Smart Trends for
+Computing and Communication in 2023.
+
+EDUCATION
+M.S., Computer Science - University of Alabama at Birmingham, Birmingham, AL
+Jan 2024 - May 2025, GPA 3.42/4.00
+Coursework: Machine Learning, Generative AI, Data Mining, Statistical Analysis, Cybersecurity
+
+B.Tech., Information Technology - VR Siddhartha Engineering College, Vijayawada, India
+Jun 2019 - Apr 2023, GPA 8.10/10.00
+Coursework: Database Management Systems, Statistics, Software Engineering
+
+PUBLICATIONS
+"Brain Tumor Detection from Brain MR Images" - 9th International Conference on Smart Trends
+for Computing and Communications, 2023.
